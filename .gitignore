@@ -1,0 +1,8 @@
+.reasonix
+*.o
+*.ppu
+*.a
+
+# Build output
+*.wdx
+*.wdx64

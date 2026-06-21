@@ -1,0 +1,6 @@
+[plugininstall]
+description=Text file encoding and line ending detector
+version=1.0.0
+type=wdx
+file=textfileinfo.wdx
+defaultdir=textfileinfo
